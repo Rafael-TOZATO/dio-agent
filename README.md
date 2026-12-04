@@ -57,6 +57,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Investiga vulnerabilidades com foco defensivo, contexto autorizado e avaliação padronizada de risco | "Revise este trecho de código no meu laboratório local." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
@@ -118,14 +119,35 @@ dio-agent/
 ├── README.md                Este guia
 ├── AGENTS.md                Definição do agente (lida pelo harness)
 ├── CLAUDE.md                Atalho para o Claude Code
+├── app.py                   Laboratório local de autenticação SQLite e SQL Injection
 ├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
+│   ├── persona.md           A personalidade, o tom e a mentoria em segurança
+│   └── knowledge/           O que o agente sabe sobre a DIO e segurança básica
+├── skills/                  Uma pasta por skill, com guia e materiais
 └── docs/
     ├── glossary.md          Glossário de termos
     └── youcom-mcp.md        Como conectar a busca do You.com
 ```
+
+## 🛡️ Especialização GuardAI
+
+O DIO Agent foi ampliado para apoiar o desafio **GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades**. A especialização ajuda estudantes a compreender falhas e priorizar correções sem perder o foco educacional: a análise começa pelo contexto e pela autorização, e as orientações permanecem defensivas e restritas a ambientes próprios ou de laboratório.
+
+A skill `skills/vulnerability-analysis/` define as perguntas de contexto e o roteiro de análise; `skills/vulnerability-analysis/README.md` explica esse processo. `agent/knowledge/security-basics.md` reúne conceitos e práticas defensivas, e `agent/persona.md` orienta o tom da mentoria. O `AGENTS.md` registra a skill e a base de conhecimento. O `app.py` oferece um laboratório local com SQLite em memória para comparar a concatenação vulnerável com uma consulta parametrizada; ele não é um serviço de rede nem deve ser usado em produção.
+
+A melhoria central escolhida é padronizar a análise por **impacto, probabilidade e severidade**, com impacto avaliado pela confidencialidade, integridade e disponibilidade. Assim, a recomendação explica não só como corrigir, mas também por que a falha merece prioridade.
+
+### Executar no harness
+
+Instale e configure o harness seguindo a documentação oficial. Depois, abra um terminal na pasta raiz deste repositório — a mesma pasta que contém `AGENTS.md` — e inicie o harness ali. Por exemplo, com o Hermes instalado e configurado, execute `hermes` nessa pasta. O harness lê as instruções do projeto; descreva o cenário e o escopo autorizado para começar a mentoria.
+
+Para executar somente o laboratório local, use Python 3:
+
+```bash
+python app.py
+```
+
+O banco de demonstração existe apenas em memória durante a execução. A função vulnerável está presente para revisão controlada; a função corrigida usa parâmetros SQLite (`?`) e é a abordagem a adotar em aplicações reais.
 
 ---
 
@@ -140,3 +162,16 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+---
+
+## Contato e perfis profissionais
+
+- **Localidade:** Mauá, SP
+- [GitHub — Rafael-TOZATO](https://github.com/Rafael-TOZATO)
+- [LinkedIn — rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81/)
+- [Medium — @ornelas.tozato](https://medium.com/@ornelas.tozato)
+- [DEV Community — rafaeltozato](https://dev.to/rafaeltozato)
+- [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app)
+- [h-folio-l0.vercel.app](https://h-folio-l0.vercel.app)
+- [ornelas.tozato@gmail.com](mailto:ornelas.tozato@gmail.com)

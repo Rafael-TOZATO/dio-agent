@@ -1,177 +1,377 @@
-# 🤖 DIO Agent
+ <div align="center">
 
-> Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
+<img src="GuardAI_%20Mentor%20de%20Seguran%C3%A7a%20Neon.gif" alt="GuardAI: Mentor de Segurança Neon" width="100%" />
 
-O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
+# 🤖 DIO Agent — GuardAI AppSec & Defensive Lab
 
-Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
+**Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me), agora ampliado com análise defensiva de vulnerabilidades, segurança de aplicações e governança de riscos.**
 
----
+[![DIO](https://img.shields.io/badge/DIO-Agent%20AppSec%20Lab-00B4D8?style=for-the-badge&logo=github&logoColor=white)](https://dio.me)
+[![IA](https://img.shields.io/badge/Inteligência-Artificial-8B5CF6?style=for-the-badge&logo=openai&logoColor=white)](#especializacao-guardai)
+[![Security](https://img.shields.io/badge/Foco-Segurança%20Defensiva-10B981?style=for-the-badge&logo=shield&logoColor=white)](#especializacao-guardai)
+[![MITRE](https://img.shields.io/badge/Framework-MITRE%20ATT%26CK-6366F1?style=for-the-badge&logo=securityscorecard&logoColor=white)](#especializacao-guardai)
+[![Python](https://img.shields.io/badge/Python-3-F59E0B?style=for-the-badge&logo=python&logoColor=white)](#laboratorio-local)
+[![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](#laboratorio-local)
+[![Status](https://img.shields.io/badge/Status-Pronto%20para%20Validação-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white)](#validacao)
 
-## ✨ Três palavras para começar
+**ESTUDE • PRATIQUE • PROTEJA • EVOLUA**
 
-- 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
-- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vários harnesses.
-- 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
+</div>
 
-Esses e outros termos estão no [Glossário](docs/glossary.md).
+## 📌 Sobre o projeto
 
----
+O **DIO Agent** é um agente de Inteligência Artificial desenvolvido para acompanhar estudantes durante sua jornada de aprendizagem na DIO.
+
+Ele conhece as experiências da plataforma, incluindo Bootcamps, Formações, Cursos, Desafios e oportunidades de desenvolvimento profissional, auxiliando na organização dos estudos, resolução de problemas e planejamento de carreira.
+
+Com a extensão **GuardAI — AppSec & Defensive Lab**, o projeto amplia suas capacidades para o contexto de segurança da informação, incorporando orientação para análise defensiva de vulnerabilidades, investigação técnica, contextualização de ameaças e priorização de correções.
+
+A proposta integra aprendizagem, Inteligência Artificial e fundamentos de cibersegurança em um ambiente orientado à prática.
+
+### 🎯 Objetivos
+
+- Desenvolver uma experiência de aprendizagem assistida por IA.
+- Facilitar o planejamento e a organização dos estudos.
+- Apoiar a resolução orientada de desafios técnicos.
+- Aplicar conceitos de segurança defensiva e AppSec.
+- Estruturar análises de vulnerabilidades e riscos.
+- Incentivar boas práticas de desenvolvimento seguro.
+- Integrar referências de segurança e governança tecnológica.
+
+## ✨ Três conceitos fundamentais
+
+- 🧠 **Agente de IA:** diferente de um chatbot convencional, um agente pode interpretar objetivos, consultar informações, planejar etapas e executar ações dentro das capacidades e permissões do ambiente.
+- 🖥️ **Harness:** ambiente de execução que disponibiliza ferramentas e recursos para o agente. O mesmo agente pode funcionar em diferentes harnesses compatíveis.
+- 🧩 **Skill:** habilidade especializada, documentada em um guia de execução, que orienta o agente na realização de determinadas tarefas.
+
+Esses conceitos e outros termos técnicos estão disponíveis no [Glossário](docs/glossary.md).
 
 ## 🚀 Comece em 3 passos
 
-### 1️⃣ Instale um harness
+### 1. Instale um harness
 
-Recomendamos o **Google Antigravity**, que tem limites de uso generosos para quem está começando. Mas qualquer harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
+Recomendamos o **Google Antigravity** para quem está começando. Entretanto, o projeto contempla diferentes ambientes compatíveis.
 
 | Harness | Documentação oficial |
-|---------|----------------------|
-| Google Antigravity (recomendado) | https://antigravity.google/docs |
+|:---|:---|
+| Google Antigravity | https://antigravity.google/docs |
 | Claude Code | https://code.claude.com/docs |
 | Codex | https://developers.openai.com/codex |
 | OpenCode | https://opencode.ai/docs |
 | Hermes | https://hermes-agent.nousresearch.com/docs |
 
-### 2️⃣ Baixe o DIO Agent e abra no harness
+### 2. Baixe o DIO Agent
 
-Baixe este repositório do jeito mais simples para você:
+Existem duas maneiras de obter o projeto:
 
-- **Com Git:** no terminal, rode `git clone https://github.com/digitalinnovationone/dio-agent.git`
-- **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
+**Com Git:**
 
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent`; pelo .zip, `dio-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
-
-### 3️⃣ Converse
-
-Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [modelos de prompt](#-modelos-de-prompt) abaixo: quanto mais contexto você dá, melhor o agente ajuda.
-
----
-
-## 🧩 As skills do agente
-
-| Skill | Para que serve | Experimente pedir |
-|-------|----------------|-------------------|
-| [Plano de estudos](skills/study-plan/SKILL.md) | Organiza o que estudar, em que ordem e em quanto tempo | "Quero concluir este Bootcamp em 2 meses, me ajuda?" |
-| [Destravar desafio](skills/unblock-challenge/SKILL.md) | Conduz você até a solução de um desafio, sem dar a resposta pronta | "Travei nesse desafio, me ajuda?" |
-| [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos de forma simples, com analogias e exemplos | "Não entendi o que é uma API." |
-| [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
-| [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
-| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
-| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Investiga vulnerabilidades com foco defensivo, contexto autorizado e avaliação padronizada de risco | "Revise este trecho de código no meu laboratório local." |
-
-A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
-
----
-
-## 📝 Modelos de prompt
-
-Copie, preencha o que está entre colchetes e envie. Não precisa de formato perfeito: o agente pede mais detalhes se precisar.
-
-**🗺️ Plano de estudos**
-
-```
-Quero montar um plano de estudos.
-- Meu objetivo: [ex: ser dev back-end, concluir um Bootcamp]
-- O que quero fazer na DIO: [link ou nome do Bootcamp, Formação, Aceleração ou Carreira]
-- O que já tenho: [um plano de ação ou de estudos, se tiver]
-- Meu nível hoje: [iniciante, intermediário, avançado]
-- Tempo disponível: [ex: 1 hora por dia, de segunda a sexta]
+```bash
+git clone https://github.com/digitalinnovationone/dio-agent.git
 ```
 
-**🔓 Destravar desafio**
+**Sem Git:**
 
-```
-Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
-- O que o desafio pede: [cole o enunciado ou, no Desafio de Projeto, o link do repositório do desafio]
-- Onde eu travei: [explique o ponto da dificuldade]
-- Meu código ou repositório: [cole o código ou o link, se tiver]
-Me ajuda a destravar sem dar a resposta pronta.
-```
+1. Acesse o repositório no GitHub.
+2. Clique no botão verde **Code**.
+3. Selecione **Download ZIP**.
+4. Extraia os arquivos.
 
-**💡 Explicar conceito**
+Abra no harness a pasta principal do projeto, onde está localizado o arquivo `AGENTS.md`.
 
-```
-Me explica o conceito de [ex: API, laço de repetição, herança].
-- Meu nível: [nunca vi, já ouvi falar, quero aprofundar]
-```
+O harness utiliza esse arquivo como referência para compreender as instruções e o contexto do agente.
 
-**🧭 Caminho AI Builder**
+### 3. Comece a conversar
 
-```
-Quero escolher meu próximo passo na Carreira AI Builder.
-- O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
-- Minha experiência com programação: [nenhuma, o básico, trabalho com desenvolvimento]
-- Meu objetivo: [ex: mudar de carreira, tirar uma ideia do papel]
-```
+Interaja naturalmente com o agente, apresentando seu objetivo, contexto e resultado esperado.
 
----
+Você pode solicitar um plano de estudos, explicações técnicas, auxílio em desafios, pesquisas ou análises defensivas.
 
-## 🔄 Mantenha o DIO Agent atualizado
+Consulte os [Modelos de Prompt](#modelos-de-prompt) para conhecer exemplos de utilização.
 
-O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
+## 🧩 Skills do agente
 
----
+As skills representam as competências especializadas disponíveis para orientar as atividades do DIO Agent.
 
-## 🗂️ Estrutura do repositório
+| Skill | Finalidade | Exemplo de solicitação |
+|:---|:---|:---|
+| [Plano de estudos](skills/study-plan/SKILL.md) | Organiza conteúdos, prioridades e cronogramas. | Quero concluir este Bootcamp em 2 meses. |
+| [Destravar desafio](skills/unblock-challenge/SKILL.md) | Orienta a resolução de desafios sem entregar diretamente a resposta. | Estou travado neste desafio. |
+| [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos técnicos com analogias e exemplos. | Explique como funciona uma API. |
+| [Pesquisa na web](skills/web-search/SKILL.md) | Pesquisa informações atuais e apresenta fontes. | Qual é a versão estável do Node.js? |
+| [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Avalia projetos, GitHub e apresentação profissional. | Analise meu portfólio para uma vaga júnior. |
+| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Orienta a evolução na carreira AI Builder. | Qual formação devo priorizar? |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Estrutura investigações defensivas e avaliação de riscos. | Analise este código do meu laboratório local. |
 
-```
-dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
-├── app.py                   Laboratório local de autenticação SQLite e SQL Injection
-├── agent/
-│   ├── persona.md           A personalidade, o tom e a mentoria em segurança
-│   └── knowledge/           O que o agente sabe sobre a DIO e segurança básica
-├── skills/                  Uma pasta por skill, com guia e materiais
-└── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
-```
+A pesquisa na web utiliza os recursos disponibilizados pelo harness. Quando não houver busca integrada, consulte a documentação de [integração com You.com](docs/youcom-mcp.md).
 
 ## 🛡️ Especialização GuardAI
 
-O DIO Agent foi ampliado para apoiar o desafio **GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades**. A especialização ajuda estudantes a compreender falhas e priorizar correções sem perder o foco educacional: a análise começa pelo contexto e pela autorização, e as orientações permanecem defensivas e restritas a ambientes próprios ou de laboratório.
+**GuardAI — AppSec & Defensive Lab** é a extensão orientada à segurança defensiva do projeto.
 
-A skill `skills/vulnerability-analysis/` define as perguntas de contexto e o roteiro de análise; `skills/vulnerability-analysis/README.md` explica esse processo. `agent/knowledge/security-basics.md` reúne conceitos e práticas defensivas, e `agent/persona.md` orienta o tom da mentoria. O `AGENTS.md` registra a skill e a base de conhecimento. O `app.py` oferece um laboratório local com SQLite em memória para comparar a concatenação vulnerável com uma consulta parametrizada; ele não é um serviço de rede nem deve ser usado em produção.
+Seu propósito é aproximar o aprendizado de Inteligência Artificial das práticas de segurança de aplicações, análise técnica e governança de riscos.
 
-A melhoria central escolhida é padronizar a análise por **impacto, probabilidade e severidade**, com impacto avaliado pela confidencialidade, integridade e disponibilidade. Assim, a recomendação explica não só como corrigir, mas também por que a falha merece prioridade.
+### Áreas de atuação
 
-### Executar no harness
+| Especialidade | Aplicação |
+|:---|:---|
+| Application Security | Avaliação de segurança de aplicações e código. |
+| Vulnerability Analysis | Identificação, contextualização e classificação de vulnerabilidades. |
+| Threat Intelligence | Interpretação de informações relacionadas a ameaças. |
+| MITRE ATT&CK | Referência para contextualização de técnicas e comportamentos adversários. |
+| CIA Triad | Avaliação dos princípios de confidencialidade, integridade e disponibilidade. |
+| Risk Governance | Organização e priorização de riscos e medidas corretivas. |
+| Secure Development | Orientação para práticas de desenvolvimento seguro. |
 
-Instale e configure o harness seguindo a documentação oficial. Depois, abra um terminal na pasta raiz deste repositório — a mesma pasta que contém `AGENTS.md` — e inicie o harness ali. Por exemplo, com o Hermes instalado e configurado, execute `hermes` nessa pasta. O harness lê as instruções do projeto; descreva o cenário e o escopo autorizado para começar a mentoria.
+### 🔐 Abordagem de segurança
 
-Para executar somente o laboratório local, use Python 3:
+O GuardAI adota uma abordagem defensiva baseada em:
 
-```bash
-python app.py
+1. Identificação de possíveis vulnerabilidades.
+2. Investigação do contexto técnico.
+3. Avaliação dos impactos potenciais.
+4. Classificação e priorização de riscos.
+5. Orientação para mitigação e correção.
+6. Registro dos resultados e recomendações.
+
+**Princípio operacional:** as análises devem ocorrer em ambientes próprios, autorizados ou expressamente disponibilizados para avaliação.
+
+O objetivo é fortalecer a prevenção, a proteção e a maturidade de segurança, não executar atividades de exploração não autorizada.
+
+## 🧪 Laboratório local
+
+O projeto apresenta uma proposta de laboratório baseada em:
+
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+
+</div>
+
+### Tecnologias
+
+- **Python 3:** linguagem utilizada como referência para desenvolvimento e automação.
+- **SQLite:** banco de dados relacional leve para persistência local de informações.
+
+### Finalidade do ambiente
+
+- Apoiar experimentações controladas.
+- Organizar dados de análises.
+- Desenvolver exemplos de automação.
+- Estudar conceitos de segurança de aplicações.
+- Estruturar registros técnicos de vulnerabilidades.
+
+A presença dessas tecnologias no projeto não significa que todas as funcionalidades estejam implementadas ou operacionalmente validadas.
+
+## 📝 Modelos de prompt
+
+Os exemplos abaixo podem ser copiados e adaptados conforme o objetivo de aprendizagem.
+
+### 🗺️ Plano de estudos
+
+```text
+Quero montar um plano de estudos.
+
+- Meu objetivo: [objetivo profissional ou acadêmico]
+- Formação ou Bootcamp: [nome ou link]
+- Conhecimentos atuais: [descrever]
+- Meu nível: [iniciante, intermediário ou avançado]
+- Tempo disponível: [horas por dia]
+- Prazo desejado: [período]
+
+Organize um cronograma com etapas, prioridades e metas.
 ```
 
-O banco de demonstração existe apenas em memória durante a execução. A função vulnerável está presente para revisão controlada; a função corrigida usa parâmetros SQLite (`?`) e é a abordagem a adotar em aplicações reais.
+### 💻 Destravar desafio
+
+```text
+Estou com dificuldades em um desafio técnico.
+
+- Desafio: [nome ou descrição]
+- Linguagem: [linguagem utilizada]
+- O que já tentei: [descrever]
+- Erro encontrado: [mensagem ou comportamento]
+
+Analise o problema e conduza a resolução
+por etapas, explicando o raciocínio.
+```
+
+### 🧠 Explicar conceito
+
+```text
+Quero compreender um conceito técnico.
+
+- Assunto: [conceito]
+- Meu nível: [iniciante ou intermediário]
+- Objetivo: [onde pretendo aplicar]
+
+Explique com fundamentos técnicos,
+analogias e exemplos práticos.
+```
+
+### 🌐 Pesquisa na web
+
+```text
+Preciso pesquisar uma informação atualizada.
+
+- Tema: [assunto]
+- Contexto: [descrever]
+- Objetivo: [resultado esperado]
+
+Pesquise informações recentes,
+compare os resultados e apresente
+as fontes utilizadas.
+```
+
+### 📂 Revisão de portfólio
+
+```text
+Quero avaliar meu portfólio profissional.
+
+- GitHub: [link]
+- LinkedIn: [link]
+- Área de interesse: [área]
+- Objetivo profissional: [objetivo]
+
+Analise a organização dos projetos,
+a documentação, a apresentação técnica
+e os pontos que precisam de melhoria.
+```
+
+### 🤖 Caminho AI Builder
+
+```text
+Quero desenvolver minha trajetória
+na carreira AI Builder.
+
+- Conhecimentos atuais: [descrever]
+- Experiência com IA: [descrever]
+- Linguagens conhecidas: [descrever]
+- Objetivo profissional: [descrever]
+- Tempo disponível: [informar]
+
+Apresente uma sequência de aprendizagem
+com competências e projetos práticos.
+```
+
+### 🛡️ Análise de vulnerabilidades
+
+```text
+Quero realizar uma análise defensiva
+em um ambiente autorizado.
+
+- Ambiente: [laboratório local]
+- Tecnologia: [linguagem ou framework]
+- Código ou componente: [informar]
+- Objetivo da análise: [descrever]
+
+Identifique possíveis vulnerabilidades,
+explique os impactos técnicos,
+contextualize os riscos e apresente
+recomendações de mitigação.
+
+Organize os resultados de forma técnica,
+priorizando as correções necessárias.
+```
 
 ---
 
-## 🤝 Contribua
+## 📊 Frameworks e referências técnicas
 
-Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um pull request.
+O GuardAI utiliza como referências conceituais:
+
+| Referência | Aplicação |
+|:---|:---|
+| MITRE ATT&CK | Classificação e contextualização de técnicas adversárias. |
+| CIA Triad | Confidencialidade, integridade e disponibilidade. |
+| Application Security | Segurança de aplicações. |
+| Risk Management | Identificação, avaliação e tratamento de riscos. |
+| Secure Development | Princípios de desenvolvimento seguro. |
+
+Essas referências oferecem uma base para organizar análises, documentar evidências e estruturar recomendações.
+
+## 🔎 Validação
+
+O projeto está identificado como **Pronto para Validação**.
+
+A validação técnica deve considerar:
+
+- Integridade dos arquivos e documentação.
+- Reconhecimento correto do `AGENTS.md` pelo harness.
+- Disponibilidade e acionamento das skills.
+- Funcionamento dos fluxos de interação.
+- Consistência das análises defensivas.
+- Organização dos resultados e recomendações.
+- Funcionamento das integrações utilizadas.
+
+O selo de status representa a etapa declarada do projeto, não uma certificação de segurança ou auditoria independente.
+
+## 📚 Documentação
+
+| Documento | Conteúdo |
+|:---|:---|
+| [Glossário](docs/glossary.md) | Conceitos e terminologias do projeto. |
+| [Integração You.com](docs/youcom-mcp.md) | Orientações para conexão com pesquisa na web. |
+| [Plano de estudos](skills/study-plan/SKILL.md) | Instruções da skill de aprendizagem. |
+| [Destravar desafio](skills/unblock-challenge/SKILL.md) | Orientações para resolução de desafios. |
+| [Explicar conceito](skills/explain-concept/SKILL.md) | Estrutura de explicações técnicas. |
+| [Pesquisa na web](skills/web-search/SKILL.md) | Orientações de pesquisa. |
+| [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Critérios de avaliação de portfólio. |
+| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Orientação de carreira. |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Procedimentos de análise defensiva. |
+
+## 📬 CONTATOS E PERFIS
+
+### 💻 PROJECTS & PORTFOLIOS
+
+- **App Ecosystem / Dev Hub:**  
+  https://tozato-ai-core.vercel.app
+
+- **Rafael Tozato | Hub Profissional:**  
+  https://rafael-tozato-hub.vercel.app
+
+### 🧩 AGENSI.IO
+
+- **Creator:**  
+  https://www.agensi.io/creators/rafael-ornelas-tozato
+
+### 🐙 CODES & REPOSITORIES
+
+- **GitHub:**  
+  https://github.com/Rafael-TOZATO
+
+### ✍️ ARTICLES & PUBLICATIONS
+
+- **Medium:**  
+  https://medium.com/@ornelas.tozato
+
+- **DEV Community:**  
+  https://dev.to/rafaeltozato
+
+### 🪟 MICROSOFT LEARN
+
+- **Perfil:**  
+  https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
+
+### 💼 LINKEDIN
+
+- **Perfil Profissional:**  
+  https://www.linkedin.com/in/rafaeltozato81
+
+### 📬 CONTACT
+
+- **E-mail:**  
+  ornelas.tozato@gmail.com
 
 ---
 
-## 💬 Sobre este projeto
+<div align="center">
 
-O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
+**DIO Agent — GuardAI AppSec & Defensive Lab**
 
-Bons estudos, e vem com a gente. 🚀
+Inteligência Artificial • Aprendizagem • Segurança Defensiva • Governança de Riscos
 
----
+**ESTUDE • PRATIQUE • PROTEJA • EVOLUA**
 
-## Contato e perfis profissionais
-
-- **Localidade:** Mauá, SP
-- [GitHub — Rafael-TOZATO](https://github.com/Rafael-TOZATO)
-- [LinkedIn — rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81/)
-- [Medium — @ornelas.tozato](https://medium.com/@ornelas.tozato)
-- [DEV Community — rafaeltozato](https://dev.to/rafaeltozato)
-- [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app)
-- [h-folio-l0.vercel.app](https://h-folio-l0.vercel.app)
-- [ornelas.tozato@gmail.com](mailto:ornelas.tozato@gmail.com)
+</div>

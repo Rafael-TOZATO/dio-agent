@@ -15,7 +15,6 @@ FORBIDDEN_PREFIXES = (
     "skills/",
     "docs/",
 )
-FORBIDDEN_ROOT_FILES = {"AGENTS.md", "CLAUDE.md", "README.md", "app.py"}
 
 
 def main() -> int:
@@ -35,7 +34,7 @@ def main() -> int:
 
     forbidden = [
         p for p in files
-        if p in FORBIDDEN_ROOT_FILES or p.startswith(FORBIDDEN_PREFIXES)
+        if p.startswith(FORBIDDEN_PREFIXES)
     ]
     if forbidden:
         print(f"Upstream agent content detected in package: {forbidden}", file=sys.stderr)

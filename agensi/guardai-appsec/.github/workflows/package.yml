@@ -1,0 +1,54 @@
+name: GuardAI Agensi Package
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "agensi/guardai-appsec/**"
+      - ".github/workflows/guardai-agensi-package.yml"
+  pull_request:
+    paths:
+      - "agensi/guardai-appsec/**"
+      - ".github/workflows/guardai-agensi-package.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: agensi/guardai-appsec
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate Python syntax
+        run: python -m compileall -q tools tests
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate SKILL.md metadata
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          text = Path("SKILL.md").read_text(encoding="utf-8")
+          assert text.startswith("---\n")
+          assert "\nname: guardai-appsec\n" in text
+          assert "\ndescription: " in text
+          assert "## Limites obrigatórios de segurança" in text
+          print("SKILL.md metadata and safety policy: OK")
+          PY
+      - name: Build Agensi ZIP with SKILL.md at archive root
+        run: |
+          mkdir -p ../../dist
+          zip -r ../../dist/GuardAI-AppSec-Agensi.zip \
+            SKILL.md AGENTS.md README.md demo tools tests
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GuardAI-AppSec-Agensi
+          path: dist/GuardAI-AppSec-Agensi.zip
+          if-no-files-found: error
+          retention-days: 14
